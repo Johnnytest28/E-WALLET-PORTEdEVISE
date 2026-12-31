@@ -1,8 +1,8 @@
-package com.groupe14.service;
+package com.groupe24.service;
 
-import com.groupe14.model.Devise;
-import com.groupe14.model.PorteFeuille;
-import com.groupe14.repository.PorteFeuilleRepository;
+import com.groupe24.model.Devise;
+import com.groupe24.model.PorteFeuille;
+import com.groupe24.repository.PorteFeuilleRepository;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 

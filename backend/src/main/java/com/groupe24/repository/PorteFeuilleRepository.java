@@ -1,6 +1,6 @@
-package com.groupe14.repository;
+package com.groupe24.repository;
 
-import com.groupe14.model.PorteFeuille;
+import com.groupe24.model.PorteFeuille;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 public interface PorteFeuilleRepository extends JpaRepository<PorteFeuille,Long> {
