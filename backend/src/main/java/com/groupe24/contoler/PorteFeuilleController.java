@@ -1,8 +1,8 @@
-package com.groupe14.contoler;
+package com.groupe24.contoler;
 
-import com.groupe14.model.Devise;
-import com.groupe14.model.PorteFeuille;
-import com.groupe14.service.PorteFeuilleService;
+import com.groupe24.model.Devise;
+import com.groupe24.model.PorteFeuille;
+import com.groupe24.service.PorteFeuilleService;
 import org.springframework.web.bind.annotation.*;
 
 import java.math.BigDecimal;

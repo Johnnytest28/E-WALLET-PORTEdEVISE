@@ -1,4 +1,4 @@
-package com.groupe14.model;
+package com.groupe24.model;
 
 import jakarta.persistence.*;
 
