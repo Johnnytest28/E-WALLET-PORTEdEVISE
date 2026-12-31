@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Rapport des transactions</title>
+</head>
+
+<body data-page="rapport" data-titre="RAPPORT">
+    <header>
+        <h1>Portefeuille numérique</h1>
+        <nav>
+            <a href="tarif-frais.html">Tarifs et frais</a><a href="./rapport.html">Rapport</a>
+        </nav>
+    </header>
+    <main>
+        <section>
+            <h2>Rapport des transactions</h2>
+            <form id="filtre">
+                <label for="debut">Date de début</label>
+                <input type="date" id="debut" name="debut">
+                <label for="fin">Date de fin</label>
+                <input type="date" id="fin" name="fin">
+                <label for="statut">Statut</label>
+                <select id="statut" name="status">
+                    <option value="">Tous les statuts</option>
+                    <option>Réussie</option>
+                    <option>En attente</option>
+                    <option>Échouée</option>
+                </select>
+                <button type="submit">Filtrer</button>
+            </form>
+        </section>
+        <section class="stats">
+            <div><small>Nombre de transactions</small>
+                <p id="nombre">0</p>
+            </div>
+            <div><small>Transactions réussies</small>
+                <p id="reussies">0</p>
+            </div>
+        </section>
+        <section>
+            <h2>Historique des transactions</h2>
+            <div class="scroll">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Date</th>
+                            <th>Opération</th>
+                            <th>Montant</th>
+                            <th>Statut</th>
+                        </tr>
+                    </thead>
+                    <tbody id="liste"></tbody>
+                </table>
+            </div>
+            <p id="message">Aucune transaction à afficher.</p>
+        </section>
+    </main>
+</body>
+
+</html>

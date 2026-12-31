@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transfert</title>
+</head>
+<body>
+    <!-- Menu bar and header -->
+    <header id="entete"></header>
+
+    <!-- section principale -->
+     <main>
+
+        <!-- Form section -->
+         <section class="transfer">
+            <h3>Details du transfert</h3>
+
+            <form action="/transfert" method="post">
+                <div>
+                    <label for="beneficiaire">Beneficiaire</label>
+                    <select name="beneficiaire" id="beneficiaireId" required>
+                        <option value="">Selectionnez un beneficiaire</option>
+                        <option value="1">Marie Ngo</option>
+                        <option value="2">Jean Kamdem</option>
+                    </select>
+                    <a href="/beneficiaires/nouveau">+ Nouveau beneficiaire</a>
+                </div>
+
+                <div>
+                    <label for="pays">Pays de destination</label>
+                    <select name="pays_destination" id="pays" required>
+                        <option value="CM" selected>🟩 Cameroon</option>
+                        <option value="FR">France</option>
+                        <option value="CA">Canada</option>
+                        <option value="NG">Nigeria</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="montant">Montant a envoyer</label>
+                    <input type="number" name="montant" id="montant" min="1" step="0.01" placeholder="0.00" required>
+
+                    <select name="devise_envoi" id="devise" required>
+                        <option value="EUR" selected>EUR €</option>
+                        <option value="USD">USD $</option>
+                        <option value="XAF">XAF FCFA</option>
+                    </select>
+                </div>
+
+                <fieldset>
+                    <legend>Mode de reception</legend>
+
+                    <label>
+                        <input type="radio" name="mode_reception" value="MOBILE_MONEY" checked>
+                        Mobile Money
+                    </label>
+
+                    <label>
+                        <input type="radio" name="mode_reception" value="BANQUE">
+                        Compte bancaire
+                    </label>
+
+                    <label>
+                        <input type="radio" name="mode_reception" value="ESPECES">
+                        Retrait en especes
+                    </label>
+                </fieldset>
+                <button type="submit">Continuer</button>
+            </form>
+         </section>
+
+         <!-- Recapitulatif ici -->
+         <aside>
+            <h3>Recapitulatf</h3>
+
+            <dl>
+                <div>
+                    <dt>Montant envoyer</dt>
+                    <dd id="recap_montant">0,00 XAF</dd>
+                </div>
+
+                <div>
+                    <dt>Frais de transfert</dt>
+                    <dd id="recap_frais">0,00 XAF</dd>
+                </div>
+
+                <div>
+                    <dt>Taux de change</dt>
+                    <dd id="recap_taux">655,96 XAF = 1 €</dd>
+                </div>
+
+                <div>
+                    <dt>Montant recu</dt>
+                    <dd id="recap_recu"><strong>0 FCFA</strong></dd>
+                </div>
+            </dl>
+
+            <P>Transaction securisee et chiffree</P>
+         </aside>
+     </main>
+</body>
+</html>

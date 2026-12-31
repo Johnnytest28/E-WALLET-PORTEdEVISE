@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parametre</title>
+</head>
+<body>
+    <!-- Menu bar and header -->
+    <header id="entete"></header>
+
+    <main>
+
+        <div class="left_forms">
+            <!-- Profile form -->
+            <div>
+                <form action="/parametre" method="post">
+                    <h3>Profil</h3>
+
+                    <label for="nom">
+                        <p>Nom complet</p>
+                        <input type="text" name="nom" id="nom_utilisateur" placeholder="Junior michael">
+                    </label>
+
+                    <label for="email">
+                        <p>Courriel</p>
+                        <input type="text" name="email" id="email" placeholder="example@gmail.com">
+                    </label>
+                    <button type="submit">Enregistrer</button>
+                </form>
+            </div>
+            <!-- Settings form -->
+            <div>
+                <form action="/parametre" method="post">
+                    <h3>Preferences</h3>
+
+                    <label for="currency">
+                        <p>Devise d'affichage du total</p>
+                        <select name="currency" id="currency">
+                            <option value="XAF" selected>XAF</option>
+                            <option value="EUR">EUR</option>
+                            <option value="USD">USD</option>
+                        </select>
+                    </label>
+
+                    <label for="language">
+                        <p>Langue</p>
+                        <select name="language" id="language">
+                            <option value="Francais" selected>Francais</option>
+                            <option value="englais">englais</option>
+                        </select>
+                    </label>
+                    <div>
+                        <label><span>Confirmer avant chaque envoi</span> <input type="radio" id="confirm_currency_settings" checked></label>
+                        <br>
+                        <label><span>Masquer les soldes a l'accueil</span> <input type="radio" id="hide_total"></label>
+                    </div>
+                    
+                </form>
+            </div>
+        </div>
+
+        <div class="right_forms">
+            <div>
+                <form action="/parametre" method="post">
+                    <h3>Securite</h3>
+                
+                    <label for="mot_de_passe">
+                        <p>Mot de passe actuel</p>
+                        <input type="password" name="actuel" id="mot_de_passe_actuel" placeholder="juniormichael">
+                    </label>
+                
+                    <label for="mot_de_passe">
+                        <p>Nouveau mot de passe</p>
+                        <input type="password" name="nouveau" id="nouveau_mot_de_passe">
+                    </label>
+
+                    <label for="mot_de_passe">
+                        <p>Confirmer le mot de passe</p>
+                        <input type="password" id="confirmer_mot_de_passe">
+                    </label>
+                    <button type="submit">Changer le mot de passe</button>
+                </form>
+            </div>
+
+            <div>
+                <form action="/parametre" method="get">
+                    <h3>Compte</h3>
+                    <label>
+                        <span>Etat</span> <button id="etat_compte">Actif</button>
+                    </label>
+                    <br>
+                    <label>
+                        <span>Cree le</span>  <p class="date_cree">01/12/2026</p>
+                    </label>
+                    <button id="deconnecter">Se deconnecter</button>
+                </form>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

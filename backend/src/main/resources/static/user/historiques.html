@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>historiques</title>
+</head>
+<body data-page="historiques" data-titre="HISTORIQUES">
+<!-- impoetations des onglets en commun cet à dire le menu laterale et le header-->
+
+ <nav id="menu-lateral"></nav>
+
+<!--elements propres à la pages-->
+<main>
+    <header id="entete"></header>
+    <section id="historique">
+        <form id="form-historique">
+            <div>
+                <label for="recherche">Recherche</label>
+                <input type="search"  id="recherche" name="recherche">
+            </div>
+            <div>
+                <label for="begin">Du</label>
+                <input type="date" id="begin" name="begin" required>
+            </div>
+            <div>
+                <label for="end">Au</label>
+                <input type="date" id="end" name="end"required>
+            </div>
+            <div>
+                <label for="type">Type</label>
+                <select name="TypeTrasnsaction" id="type">
+                    <option value="" selected>Tous</option>
+                    <option value="transfert">Transfert</option>
+                    <option value="paiement">Paiement</option>
+                    <option value="depot">Depot</option>
+                </select>
+            </div>
+            <div>
+                <label for="devises">Devises</label>
+                <select name="devises" id="devises">
+                    <option value="" selected>Toutes</option>
+                    <option value="USD">Dolar</option>
+                    <option value="XAF">franc</option>
+                    <option value="EUR">euro</option>
+                </select>
+            </div>
+        </form>
+        <table id="table-historique">
+            <tr>
+                <th>DATE</th>
+                <th>IDENTIFIANT</th>
+                <th>TYPE</th>
+                <th>PARTIE CONCERNEE</th>
+                <th>DEBIT</th>
+                <tH>MANTANT RECU</tH>
+                <th>ETAT</th>
+                <th>RECU</th>
+            </tr>
+        </table>
+        <P id="pagination"></P>
+    </section>
+</main>
+</body>
+</html>
