@@ -6,5 +6,28 @@
 </head>
 <body>
 <h2>NOUVEAU COMPTE</h2>
+
+<form id="formulaire">
+    <p>VEILLLEZ CREER UN CODE PIN A 5 CHIFFRES
+        <input type="password" name="pin" inputmode="numeric" pattern="[0-9]{5}" maxlength="5" required>
+    </p>
+    <p>
+        Devises:
+        <select name="devise" >
+            <option > USD</option>
+            <option > XAF</option>
+            <option > EURO</option>
+        </select>
+    </p>
+    <P> Type:
+        <select name = "type">
+            <option value="USER">UTILISATEUR</option>
+            <option value="SELLER"> COMMERCANT</option>
+        </select></sel>
+    </P>
+    <button type="submit">creer</button>
+</form>
+<P id = "message"></P>
+<script src = "/js/compte.js"></script>
 </body>
 </html>

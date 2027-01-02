@@ -1,11 +1,12 @@
 package com.groupe24.contoler;
 
-import com.groupe24.model.Devise;
-import com.groupe24.model.PorteFeuille;
+import com.groupe24.model.*;
 import com.groupe24.service.PorteFeuilleService;
 import org.springframework.web.bind.annotation.*;
+import com.groupe24.model.Transaction;
 
 import java.math.BigDecimal;
+import java.util.List;
 
 @RestController
 @RequestMapping("/api/portefeuilles")
@@ -27,12 +28,17 @@ public class PorteFeuilleController {
     }
 
     @PostMapping("/{id}/depot")
-    public PorteFeuille deposer(@PathVariable Long id, @RequestParam BigDecimal montant) {
-        return service.deposer(id,montant);
+    public PorteFeuille deposer(@PathVariable Long id, @RequestParam BigDecimal montant , @RequestParam MoyenRecharge moyen) {
+        return service.deposer(id,montant,moyen);
     }
 
     @PostMapping("/{id}/retrait")
     public PorteFeuille retrait(@PathVariable Long id,@RequestParam BigDecimal montant) {
         return service.retirer(id,montant);
+    }
+
+    @GetMapping("/{id}/historique")
+    public List<Transaction> historique(@PathVariable Long id){
+        return service.historique(id);
     }
 }
