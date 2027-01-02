@@ -1,7 +1,7 @@
-package com.blackfire.repository;
+package com.groupe24.repository;
 
-import com.blackfire.model.Users;
-import com.blackfire.model.Admin;
+import com.groupe24.model.Users;
+import com.groupe24.model.Admin;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.autoconfigure.orm.jpa.DataJpaTest;
